@@ -1,0 +1,62 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #b89f5a;
+    padding: 14px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #e2ee3c;
+    padding: 14px;
+    width: 100%;
+        top: 20px;
+}
+
+/* Main Content */
+main {
+    background-color: #b6f04c;
+    padding: 13px;
+    font-size: 18px;
+    display: inline-block;
+    justify-content: center;
+    align-items:center;
+    display: flex;
+    justify-content: center;
+}
+
+/* Footer */
+footer {
+    background-color: #89ffef;
+    text-align: left;
+    padding: 15px;
+}
+
+/* List Items */
+li {
+    display: inline;
+    width: 120px;
+    margin: 5px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    color: #f730c5;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
+div{
+    display: grid;
+    grid-template-columns: 300px  300px 300px;
+    grid-template-rows: 200px 200px 200px;
+}
